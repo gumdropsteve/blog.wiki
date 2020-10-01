@@ -1,13 +1,11 @@
 #### **Topics**
 
-[Data Science](docs/data_science)
-- [Facebook Prophet](docs/ds/prophet)
-- [RAPIDS AI](docs/ds/rapids)
-  - [BlazingSQL](docs/ds/rapids_ai/blazingsql)
+[Data Science](https://gumdropsteve.github.io/blog/docs/data_science)
+- [Facebook Prophet](https://gumdropsteve.github.io/blog/docs/ds/prophet)
+- [RAPIDS AI](https://gumdropsteve.github.io/blog/docs/ds/rapids)
+  - [BlazingSQL](https://gumdropsteve.github.io/blog/docs/ds/rapids_ai/blazingsql)
 
-[Gaming](docs/gaming)
+[Gaming](https://gumdropsteve.github.io/blog/docs/gaming)
 
-[Programming](docs/programming)
-- [Selenium WebDriver](docs/pr/selenium)
-
-[...](docs/more)
+[Programming](https://gumdropsteve.github.io/blog/docs/programming)
+- [Selenium WebDriver](https://gumdropsteve.github.io/blog/docs/pr/selenium)
